@@ -1,5 +1,3 @@
-h1. Logs
-
 To provide more details on your issue we recommend you to give us debug logs from your device.
 
 Here is an instruction how to get it:

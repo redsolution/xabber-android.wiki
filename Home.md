@@ -1,1 +1,33 @@
-Welcome to the xabber-android wiki!
+# Version history
+
+[Change log for the main application version in Google Play](https://github.com/redsolution/xabber-android/wiki/Xabber-Version-History)
+
+# Internationalization
+
+If you want to help with translation to you native language, please contact us info[at]xabber.com.
+
+We use WebTranslateIt as a translation tool.
+
+https://webtranslateit.com/en/projects/1218-xabber
+
+[Heroes](https://github.com/redsolution/xabber-android/wiki/Top-translators)
+
+# Debug logs
+
+[Instructions how to get debug logs from your device](https://github.com/redsolution/xabber-android/wiki/Debug-logs)
+
+# Permissions
+
+List of permissions required by Xabber:
+
+* [Permissons (in English)](https://github.com/redsolution/xabber-android/wiki/Permissons)
+* [Разрешение (in Russian)](https://github.com/redsolution/xabber-android/wiki/%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F)
+* [Berechtigungen (in German)](https://github.com/redsolution/xabber-android/wiki/Berechtigungen)
+
+# Third party integration
+
+[Open intent](https://github.com/redsolution/xabber-android/wiki/Open-intent)
+
+h1. FAQ
+
+[Frequently asked questions](https://github.com/redsolution/xabber-android/wiki/FAQ)

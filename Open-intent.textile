@@ -1,0 +1,166 @@
+h2. Intro
+
+*OPEN INTENT IS NOT IMPLEMENTED YET!*
+
+Xabber supports "XMPP URI Scheme Query Components":http://xmpp.org/extensions/xep-0147.html.
+
+It makes possible to click hyperlink like
+
+<pre>
+xmpp:contact@example?message
+</pre>
+
+from another application to open chat with contact@example.com.
+
+If more than one account contains contact@example.com, choose dialog will be shown.
+
+Uri
+
+<pre>
+xmpp://account@example.com/contact@example.com?message;body=Hello%20world!
+</pre>
+
+can be used to open chat with contact@example.com for account@example.com having “Hello world!” text already entered.
+
+To trigger Xabber from your application you can use Intent:
+
+<pre>
+Intent intent = new Intent(Intent.ACTION_VIEW);
+Uri uri = new Uri.Builder()
+    .scheme("xmpp")
+    .authority("account@example.com")
+    .path("contact@example.com")
+    .encodedQuery("message;body=" + Uri.encode("Hello word!"))
+    .build();
+intent.setData(uri);
+startActivity(intent);
+</pre>
+
+h2. Automatic action preform
+
+To preform an action without user confirmation broadcast with "com.xabber.android.action.PERFORM" action and appropriated data should be used.
+Required permissions are described below.
+
+For example to change status from your application you can use:
+
+<pre>
+Intent intent = new Intent("com.xabber.android.action.PERFORM");
+Uri uri = new Uri.Builder()
+    .scheme("xmpp")
+    .authority("account@example.com")
+    .encodedQuery("status;mode=chat;text=" + Uri.encode("Sun shine!"))
+    .build();
+intent.setData(uri);
+sendBroadcast(intent);
+</pre>
+
+@AndroidManifest.xml@ should contains:
+
+<pre>
+<uses-permission android:name="com.xabber.android.permission.STATUS" />
+</pre>
+
+"com.xabber.androiddev.action.PERFORM" and "com.xabber.androidvip.action.PERFORM" actions should be used for development and vip version.
+
+h1. Query actions
+
+h2. Message action
+
+Uri:
+
+<pre>
+xmpp:[//account@example.com/]contact@example.com?message[;body=<text>]
+</pre>
+
+Description: Opens chat.
+
+| Key | Value | Description |
+| body | Text value | Optional text to be sent |
+
+The permission required for automatic preform:
+
+* com.xabber.android.permission.MESSAGE
+
+
+h3. Status action
+
+Uri:
+
+<pre>
+xmpp:[//account@example.com]?status[;mode=<mode>][;text=<text>]
+</pre>
+
+Description: Opens status change activity.
+
+| Key | Value | Description |
+| mode | One of the following values: “chat”, “available”, “away”, “xa”, “dnd”, “unavailable” | Status mode. |
+| text | Text value | Status text. |
+
+The permission required for automatic preform:
+
+* com.xabber.android.permission.STATUS
+
+The permission required for change mode from or to “unavailable” value:
+
+* com.xabber.android.permission.CONNECTION
+
+h3. Account action
+
+Uri:
+
+<pre>
+xmpp://account@example.com?account[;enable=True|False]
+</pre>
+
+Description: Change account settings.
+
+| Key | Value | Description |
+| enable | One of the following values: “true”, “false” | Whether account should be listed in contact list. |
+
+The permission required for automatic preform:
+
+* com.xabber.android.permission.CONNECTION
+
+h3. Exit action
+
+Uri:
+
+<pre>
+xmpp:?exit
+</pre>
+
+Description: Closes application.
+
+Note: Please use this action instead of killing application in order to prevent data loss.
+
+The permission required for automatic preform:
+
+* com.xabber.android.permission.EXIT
+
+h3. Account list
+
+Some actions require account's bare jid (localpart@domainpart without resource part) as an URI authority.
+
+External application can list accounts using "getAccountsByType":http://developer.android.com/reference/android/accounts/AccountManager.html#getAccountsByType%28java.lang.String%29.
+Note: this method requires the caller to hold the permission GET_ACCOUNTS.
+Available account types are:
+
+* com.xabber.android
+* com.xabber.androiddev
+* com.xabber.androidvip
+
+Content provider is to be implemented in order to provide list of accounts without system contact list integration enabled.
+
+h2. XMPP Registrar Considerations
+
+Not all of query types and keys defined here are presented in the “registry”:http://xmpp.org/registrar/querytypes.html maintained by XMPP Standards Foundation.
+
+h2. Implementation notes
+
+The delimiter between key-value pairs is the ‘;’ character instead of the ‘&’ character used in many other URI schemes. This delimiter has been chosen in order to avoid problems with escaping the ‘&’ character in HTML and XML applications ["RFC-5122":http://tools.ietf.org/html/rfc5122#section-2.5].
+
+Workaround for NullPointerException in Android 1.5:
+
+<pre>
+uri = Uri.parse(uri.toString());
+</pre>

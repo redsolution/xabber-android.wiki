@@ -1,0 +1,22 @@
+h1. Permissons
+
+h2. Required permissions
+
+*Network communication \ full Internet access* - for connection with your servers.
+*Network communication \ view network state* - for effective connection management.
+*Storage \ modify/delete USB storage contents modify/delete SD card contents* - for chat export feature.
+*Hardware controls \ control vibrator* - for notifications (can be disabled).
+*System tools \ prevent tablet from sleeping prevent phone from sleeping* - for connection maintenance (can be disabled).
+*System tools \ automatically start at boot* - for auto boot (can be disabled).
+ 
+h2. Permissions required for contact list integration (can be disabled)
+
+*Your personal information \ write contact data* - for adding contacts form Xabber contact list into system contact list to be merged.
+*Your personal information \ read contact data* - for reading list of existent Xabber contacts.
+*Your accounts \ manage the accounts list* - for creating Xabber accounts with related contacts.
+*Your accounts \ act as an account authenticator* - for access to Xabber accounts.
+*Your accounts \ discover known accounts* - for reading list of existent Xabber accounts.
+*System tools \ write sync settings* - for Xabber contacts synchronization management.
+*System tools \ read sync settings* - for reading Xabber's synchronization settings.
+
+This permission group is typical for any applications that can add its own contacts. 

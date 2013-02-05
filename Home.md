@@ -28,6 +28,6 @@ List of permissions required by Xabber:
 
 [Open intent](https://github.com/redsolution/xabber-android/wiki/Open-intent)
 
-h1. FAQ
+# FAQ
 
 [Frequently asked questions](https://github.com/redsolution/xabber-android/wiki/FAQ)

@@ -1,0 +1,22 @@
+h1. Berechtigungen
+
+h2. Erforderliche Berechtigungen
+
+*Netzkommunikation \ Uneingeschränkter Internetzugriff* - Für die Verbindung zu den Servern.
+*Netzkommunikation \ Netzwerkstatus anzeigen* - Zum effektiven Verbindungsmanagement.
+*Speicher \ SD-Karten-Inhalt ändern/löschen* - Zum Exportieren des Gesprächsverlaufs.
+*Hardware-Steuerelemente \ Vibrationsalarm steuern* - Zur Benachrichtigung durch Vibration (kann deaktiviert werden).
+*System-Tools \ Standby-Modus deaktivieren* - Zum Verbindungsmanagement (kann deaktiviert werden).
+*System-Tools \ Automatisch nach dem Booten starten* - Zum Autostart (kann deaktiviert werden).
+
+h2. Erforderliche Berechtigungen für die Integration in die Kontaktliste
+
+*Ihre persönlichen Informationen* \ Kontaktdaten schreiben - Zum Hinzufügen von Xabber Kontakten in die Telefon-Kontaktliste.
+*Ihre persönlichen Informationen* \ Kontaktdaten lesen - Zum Lesen der Liste bestehender Xabber Kontakte.
+*Ihre Konten \ Kontoliste verwalten* - Zum Erstellen von Xabber Konten.
+*Ihre Konten \ Als Kontoauthentifizierer fungieren* - Zum Zugriff auf Xabber Konten.
+*Ihre Konten \ Bekannte Konten suchen* - Zum Lesen der Liste bestehender Xabber Konten.
+*System-Tools \ Synchronisierungseinstellungen schreiben* - Zum Verwalten der Synchronisierung von Xabber Kontakten.
+*System-Tools \ Synchronisierungseinstellungen lesen* - Zum Lesen der Xabber Synchronisierungseinstellungen.
+
+Diese Berechtigungen sind typisch für Anwendungen, die ihre eigenen Kontakte in die Telefon-Kontaktliste schreiben können.

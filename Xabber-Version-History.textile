@@ -1,0 +1,297 @@
+h1. Xabber Version History
+
+h2. 0.9.29a (release date 2013-01-30)
+
+* Source Codes of Xabber are now available on GitHub
+* Czech translations\n+ Call attention feature
+* Notifications based on key phrase
+* Option to disable typing notifications
+* List of occupants in a chat room (view only)
+* Multiple minor fixes
+* Multiple translations fixed
+
+Thank you folks!
+
+h2. 0.9.28d (release date 2012-12-24)
+
+We are happy to announce that source code of Xabber will be released in January 2013 under GNU GPLv3 license!
+Merry Christmas everyone!
+
+h2. 0.9.28c (release date 2012-12-19)
+
+Merry Christmas! 
+
+* Dutch, Slovak, Turkish, Chinese translations 
+* Message archive support (Prosody plug-in is recommended on the server side) 
+* Per account history settings 
+* Copy OTR fingerprint to the clipboard 
+* Server certificate validation fixed 
+* Reduced reconnection traffic 
+* Notifications in conferences fixed 
+* List of active chat fixed 
+* Message delivery receipts fixed 
+* Typing notifications fixed 
+* Minor fixes 
+* Multiple translations fixed 
+
+Thank you guys!
+
+h2. 0.9.27a (release date 2012-07-13)
+
+* Vote for open source
+
+h2. 0.9.27 (release date 2012-07-12)
+
+* OTR (Off-The-Record) encryption support
+* Check for the server certificate option
+* Legacy SSL authorization option
+* Message delivery receipts
+* Vibro settings for each chat
+* Activity based statuses improved
+* Status based priority support
+* Fixed connection issues for Windows Live Messenger (MSN) and vk chat
+* Notification icons for Android 4+ fixed
+* SRV lookup and DNS round robin improved
+* Translations fixed (Thank you folks!)
+
+h2. 0.9.26f (release date 2012-06-01)
+
+* Chat scrolling issue fixed
+* Minor fixes
+
+h2. 0.9.26e (release date 2012-05-25)
+
+* Chat scrolling issue fixed
+* Minor fixes
+
+h2. 0.9.26d (release date 2012-05-24)
+
+* Chat scrolling issue fixed
+* Minor fixes
+
+h2. 0.9.26c (release date 2012-05-24)
+
+* Customize font size in chat
+* Notification options for each contact
+* Typing-notification
+* Shortcut to a chat on home screen
+* Displaying a message on a new line option
+* Chat speedup
+* Chat scrolling fixed
+* Notifications fixed
+* Loading invalid avatars fixed
+* Minor fixes
+
+h2. 0.9.25a (release date 2012-05-05)
+
+* View contact's information (vCard and online resourses)
+* Show contact's client software icon in contact list
+* Now everybody can see, that you are using Xabber VIP version :)
+* Option to notify on the first message only in a chat
+* Option not to show message text in notification area
+* Option to reset “Show offline contacts” settings
+* Ping support
+* Minor fixes
+
+h2. 0.9.24c (release date 2012-04-28)
+
+* Minor fix for vip version
+
+h2. 0.9.24b (release date 2012-04-28)
+
+* Integration into Android accounts and contacts 
+* Share using Xabber 
+* Quick contacts in Xabber 
+* Focus on input field when opening chat 
+* Do not keep password option 
+* Merge "Google Talk" and "Google Talk for Domains" account types 
+* Icon in honor of International Workers' Day 
+* "Use custom host" connection option fixed 
+* Black screen on clear notification fixed 
+
+NB: New permissions will be required.
+
+h2. 0.9.23a (release date 2012-04-10)
+
+* Windows Live Messenger support (Android 2.2 or higher required)
+* Odnoklassniki support
+* Prevent WiFi from been disabled
+* Move "Close all chats" to the option menu
+* Xabber is now available on Amazon Appstore
+* Fixed notifications on Android 4.0.3+
+* Minor fixes
+
+NB: Preventing WiFi from been disabled will reduce battery life. You can disable this function in application settings.
+
+h2. 0.9.22 (release date 2012-03-13)
+
+* Design update
+* Hardware search button support
+* Unreasonable disconnect error fixed
+* Export large message history fixed
+* Minor fixes
+
+NB: New permission needed for better connection management
+
+h2. 0.9.21 (release date 2012-01-06)
+
+* Critical reconnect loop bug fixed 
+* Minor fixes
+
+h2. 0.9.20 (release date 2011-12-30)
+
+* Option to hide state change in conferences
+* Minor bug fix in chat
+* Minor packet processing fix
+
+h2. 0.9.19 (release date 2011-12-21)
+
+* Polish translation (thank you, Qrix!)
+* Export message history to SD card
+* "Don't use SASL Authentication" option for old servers
+* Close all chats option
+* Hide keyboard after send message option
+* Icons updated
+* Adding contact dialog improved
+* Reconnection improved
+* Displaying offline contacts fixed
+* Vibration bug fixed 
+If vibro does not work please check phone settings or enable option: Settings - Notifications - Ignore system vibro settings.
+
+h2. 0.9.18 (release date 2011-10-10)
+
+* Start at phone boot option
+* Contact search
+* "Always show offline contacts" option for specified groups
+* "Away" status after specified timeout
+* Reconnection improved
+* Persistent contact list, does not disappear while disconnected
+* Contact list and chat scrolling speed improved
+* Disconnected rooms in contact list are always shown
+* Adding contacts menu fixed
+* Fixed vibro for some phones
+* Minor fixes
+
+h2. 0.9.17 (release date 2011-06-30)
+
+* SRV records support
+* Geolocation function is temporarily disabled.
+
+h2. 0.9.16 (release date 2011-06-20)
+
+* Installation on SD card
+* Option to notify on incoming messages in open chat
+* Reduced traffic usage
+* Reconnection issues fix
+* Memory leak fix
+* Fixed work with the conferences
+* Fixed account settings update
+* Fixed notification about incoming messages
+* Minor fixes in chat
+* German translation fix (thank you, Niklas Casper, Sven Rohweder, Sven Henze, Julian Berkner)
+
+h2. 0.9.15 (release date 2011-06-08)
+
+* French translation (thank you, Charlie Huriel!)
+* Аccount type "Google Talk for Domains" added
+* Chat input box mad cursor fix
+* Speedup chat with long message history
+* Minor fixes in chat
+* Minor fixes in notification bar
+* Fix message duplication in MUC
+* Screen orientation change bug fixed
+
+h2. 0.9.14 (release date 2011-04-12)
+
+* Space rocket on icon dedicated to 50th anniversary of first manned space flight by Yuri Gagarin (12.04.1961)
+* Basic multi user chat support (MUC)
+* Option to notify about incoming messages
+* Option to hide persistent notification
+* Heavily updated English and Russian translations
+* Menu rearranged
+* Chat's notification fix
+* Add account wizard improved
+* Status change window improved
+
+h2. 0.9.13 (release date 2011-03-24)
+
+* Chat switching by gestures
+* Option to turn off smiles/emoticons
+* Option to change status on screen switching-off
+* Compress and TLS issues fixed
+* Connection with jabberd2 servers fixed
+
+h2. 0.9.12 (release date 2011-02-23)
+
+* Color themes
+
+h2. 0.9.11 (release date 2011-02-01)
+
+* Hi-res icons
+* Compression options
+
+h2. 0.9.10 (release date 2011-01-29)
+
+* TLS option
+* Compression support
+* "Send message by Enter" option
+* Connection indicator
+* German language
+* Chat sped up significantly
+* Contact list fix
+* Vibro and light indication for some phones fix
+* Message receive fix
+* Reconnection on network change fix
+
+h2. 0.9.9 (release date 2010-12-24)
+
+* Support for most Jabber servers
+* Fixed error in cs locale
+* Minor bugfixes
+* Merry Christmas!
+
+h2. 0.9.8 (release date 2010-12-10)
+
+* English is now default language
+* Some changes in user interface
+
+h2. 0.9.7 (release date 2010-12-08)
+
+* Bugs with chat input fixed
+
+h2. 0.9.6 (release date 2010-12-07)
+
+* Support for googlemail.com added
+* Custom sound notifications
+* Chat switching by gestures (experimental)
+* Internal fixes.
+
+h2. 0.9.5 (release date 2010-11-30)
+
+* Typed but not sent text is now saved
+* Icons to display message status
+
+h2. 0.9.4 (release date 2010-11-24)
+
+* Emoticon support
+
+h2. 0.9.3 (release date 2010-11-24)
+
+* Context menu to quote chat message and to repeat send
+* Copy and paste chat message, clear message text
+* Remove selected chat message from history.
+* Chat with disconnected contacts fixed
+
+h2. 0.9.2 (release date 2010-11-23)
+
+* Expanding operations fix
+
+h2. 0.9.1 (release date 2010-11-23)
+
+* Clear history according settings
+* Last message for contacts optimized
+
+h2. 0.9.0 (release date 2010-11-23)
+
+* Data structure optimized
+* Multiple fixes and updates

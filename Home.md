@@ -4,7 +4,7 @@
 
 ## Internationalization
 
-If you want to help with translation to you native language, please contact us info[at]xabber.com.
+If you want to help with translation to your native language, please contact us info[at]xabber.com.
 
 We use WebTranslateIt as a translation tool.
 

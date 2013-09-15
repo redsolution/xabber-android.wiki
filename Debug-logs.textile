@@ -2,13 +2,15 @@ To provide more details on your issue we recommend you to give us debug logs fro
 
 Here is an instruction how to get it:
 
+Android < 4.1
+
 # Start Xabber
 # Enable "Debug log" in Menu → "Settings → "Debug settings"
 # Go back to the contact list and select Menu → "Exit"
 # Install CatLog:
-https://play.google.com/store/apps/details?id=com.nolanlawson.logcat
+"https://play.google.com/store/apps/details?id=com.nolanlawson.logcat":https://play.google.com/store/apps/details?id=com.nolanlawson.logcat
 or
-http://goo.gl/OBPm6
+"http://goo.gl/OBPm6":http://goo.gl/OBPm6
 # Start CatLog
 # Select Menu → "Record"
 # Start Xabber
@@ -16,6 +18,21 @@ http://goo.gl/OBPm6
 # Open CatLog
 # Select Menu → "Stop Recording"
 # Select Menu → "Send"
+# Send log file to your own email
+
+Android >= 4.1
+
+# Start Xabber
+# Enable "Debug log" in Menu → "Settings → "Debug settings"
+# Go back to the contact list and select Menu → "Exit"
+# Install Android SDK to your PC
+"http://developer.android.com/sdk/index.html":http://developer.android.com/sdk/index.html
+# Connect your phone to your PC
+# Start logging from your PC
+"http://developer.android.com/tools/help/adb.html#logcat":http://developer.android.com/tools/help/adb.html#logcat
+# Start Xabber
+# Wait for the issue
+# Stop loggin
 # Send log file to your own email
 
 N.B:

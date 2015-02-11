@@ -1,5 +1,17 @@
 h1. Xabber Version History
 
+h2. 0.9.30b (release date 2013-09-20)
+
+* TOR support using Orbot
+* Proxy support
+* Belarusian, Persian, Italian, Portuguese, Ukrainian, Chinese - China, Chinese - Taiwan translations
+* Notification in Android 4+ fixed
+* Server side history fixed
+* Exit from Xabber fixed
+* Translations fixed
+* Minor fixes
+Thank you folks!
+
 h2. 0.9.29a (release date 2013-01-30)
 
 * Source Codes of Xabber are now available on GitHub

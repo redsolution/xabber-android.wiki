@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 0.9.30f (release date 2015-01-15)
+
+* New high resolution icon
+* Translations updated
+If you don't have menu button - touch and hold the recent apps button
+
 h2. 0.9.30b (release date 2013-09-20)
 
 * TOR support using Orbot

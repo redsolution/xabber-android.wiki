@@ -10,6 +10,12 @@ Hotfix.
 
 h2. 1.0.0 (release date 2015-04-29)
 
+* Completely new user interface with Material theme, floating action buttons, expandable toolbars, etc.
+Thanks to Ahmed al-Mahmoudi @aelmahmoudy for following:
+* In-band registration (XEP-0077)
+* New OTR implementation used (https://github.com/otr4j/otr4j)
+* DNS library version updated 
+
 h2. 0.9.30f (release date 2015-01-15)
 
 * New high resolution icon

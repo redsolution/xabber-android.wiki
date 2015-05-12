@@ -1,5 +1,10 @@
 h1. Xabber Version History
 
+h2. 1.0.3 (release date 2015-05-12)
+
+* message carbons support (XEP-0280) Thanks to Simon Semenchikus and Ahmed al-Mahmoudi;
+* bug fixes.
+
 h2. 1.0.2 (release date 2015-04-30)
 
 Hotfix. Preferences menu click crash fixed.

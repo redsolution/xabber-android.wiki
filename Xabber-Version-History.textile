@@ -2,9 +2,9 @@ h1. Xabber Version History
 
 h2. 1.0.5 (release date 2015-05-13)
 
-+ clickable links bug fix;
-+ removed spaces fix;
-+ chat bottom autoscroll disabled
+* clickable links bug fix;
+* removed spaces fix;
+* chat bottom autoscroll disabled
 
 h2. 1.0.3 (release date 2015-05-12)
 

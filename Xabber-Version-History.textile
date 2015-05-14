@@ -1,5 +1,12 @@
 h1. Xabber Version History
 
+h2. 1.0.6 (release date 2015-05-14)
+
+* chat messages menu fixed and changed;
+* export chat crash fixed;
+* unused permissions removed;
+* other bug fixes.
+
 h2. 1.0.5 (release date 2015-05-13)
 
 * clickable links bug fix;

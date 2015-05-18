@@ -1,5 +1,9 @@
 h1. Xabber Version History
 
+h2. 1.0.8 (release date 2015-05-18)
+
+* bug fixes
+
 h2. 1.0.7 (release date 2015-05-15)
 
 * chat background changed and can be disabled;

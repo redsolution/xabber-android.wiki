@@ -2,6 +2,13 @@ h1. Xabber Version History
 
 h2. 1.0.8 (release date 2015-05-18)
 
+* updated left menu design;
+* improved "show message text in notification" chat preference;
+* bug fixes.
+Thank to Merijn Verstraaten @merijn for pull request.
+
+h2. 1.0.8 (release date 2015-05-18)
+
 * bug fixes
 
 h2. 1.0.7 (release date 2015-05-15)

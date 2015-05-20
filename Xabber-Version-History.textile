@@ -1,6 +1,11 @@
 h1. Xabber Version History
 
-h2. 1.0.8 (release date 2015-05-18)
+h2. 1.0.10 (release date 2015-05-20)
+
++ empty notifications during OTR session fixed;
++ contact name instead of resource name in status change notifications.
+
+h2. 1.0.9 (release date 2015-05-19)
 
 * updated left menu design;
 * improved "show message text in notification" chat preference;

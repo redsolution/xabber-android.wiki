@@ -1,5 +1,12 @@
 h1. Xabber Version History
 
+h2. 1.0.11 (release date 2015-05-21)
+
+* notifications in current chat fixed;
+* service name returned back instead of hostname for cert validation;
+* back and up button leads to contact list from chat, if entered from notification;
+* phone menu button fixed on chat screen.
+
 h2. 1.0.10 (release date 2015-05-20)
 
 * empty notifications during OTR session fixed;

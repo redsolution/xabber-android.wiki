@@ -1,5 +1,13 @@
 h1. Xabber Version History
 
+h2. 1.0.12 (release date 2015-05-25)
+
+* hardware button menu text and background should be fixed now (please write to us, if you have problems with it!);
+* contact editor crash in some situations fixed;
+* "clear status history" was hidden on some devices;
+* wrong account color when starting from shortcut widget fixed;
+* wrong "entered text" typing notification removed.
+
 h2. 1.0.11 (release date 2015-05-21)
 
 * notifications in current chat fixed;

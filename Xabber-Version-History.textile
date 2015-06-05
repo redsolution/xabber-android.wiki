@@ -1,5 +1,13 @@
 h1. Xabber Version History
 
+h2. 1.0.19 (release date 2015-06-05)
+
+* OTR bug fix: correct restart after one contact closes Xabber, Conversations stops connection, etc. If you have problems with OTR please contact us!
+* chat messages scroll fix;
+* "XMPP accounts" in side menu leads to accounts preferences screen;
+* google support libraries versions updated;
+* contact info view "up" button fixed.
+
 h2. 1.0.12 (release date 2015-05-25)
 
 * hardware button menu text and background should be fixed now (please write to us, if you have problems with it!);

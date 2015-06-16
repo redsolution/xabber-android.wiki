@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.20 (release date 2015-06-16)
+
+* Arabic, Spanish, Chinese Simplified and Japanese translations added (thanks to our translation team of volunteers); 
+* new "about" screen;
+* minor changes and fixes.
+
 h2. 1.0.19 (release date 2015-06-05)
 
 * OTR bug fix: correct restart after one contact closes Xabber, Conversations stops connection, etc. If you have problems with OTR please contact us!

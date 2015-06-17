@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.21 (release date 2015-06-17)
+
+* French translation added, Chinese simplified updated;
+* correct behavior on phone shutdown/restart;
+* fix for "you" position in RTL (Arabic).
+
 h2. 1.0.20 (release date 2015-06-16)
 
 * Arabic, Spanish, Chinese Simplified and Japanese translations added (thanks to our translation team of volunteers); 

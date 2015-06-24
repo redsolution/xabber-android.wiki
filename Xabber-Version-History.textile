@@ -1,5 +1,12 @@
 h1. Xabber Version History
 
+h2. 1.0.22 (release date 2015-06-24)
+
+* "Taskbar icon" option fixed (#483);
+* OTR session refreshed, when contact goes offline (#413); 
+* German, Serbian and Chinese Traditional translations added;
+* French, Chinese Simplified, Spanish and Arabic translations updated.
+
 h2. 1.0.21 (release date 2015-06-17)
 
 * French translation added, Chinese simplified updated;

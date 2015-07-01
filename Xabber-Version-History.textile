@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.23 (release date 2015-07-01)
+
+* Ukrainian translation added. German, French, Serbian, Spanish and Japanese translations updated;
+* contact list options menu (top-right corner) disappearing should be fixed;
+* bar code scanner interaction (used in OTR fingerprint) updated.
+
 h2. 1.0.22 (release date 2015-06-24)
 
 * "Taskbar icon" option fixed (#483);

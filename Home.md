@@ -19,9 +19,9 @@ Feel free to send bug reports, reviews and wishes to info[at]xabber.com or GitHu
 
 If you want to help with translation to your native language, please contact us info[at]xabber.com.
 
-We use WebTranslateIt as a translation tool.
+We use Crowdin as a translation tool.
 
-https://webtranslateit.com/en/projects/1218-xabber
+https://crowdin.com/project/xabber
 
 [Heroes](https://github.com/redsolution/xabber-android/wiki/Top-translators)
 

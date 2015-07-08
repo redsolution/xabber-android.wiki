@@ -1,8 +1,12 @@
 h1. Xabber Version History
 
+h2. 1.0.25 (release date 2015-07-08)
+
+* Portuguese (Brazilian) translation added, Portuguese (Portugal), French and Arabic translations updated.
+
 h2. 1.0.24 (release date 2015-07-03)
 
-*  Portuguese (Portugal) translation added. Ukrainian, German and Serbian translations updated.
+* Portuguese (Portugal) translation added. Ukrainian, German and Serbian translations updated.
 
 h2. 1.0.23 (release date 2015-07-01)
 

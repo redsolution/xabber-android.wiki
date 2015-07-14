@@ -1,5 +1,13 @@
 h1. Xabber Version History
 
+h2. 1.0.28 (release date 2015-07-14)
+
+* pull requests #506 #508 #510 merged (conferences improvements and port and priority input validation);
+* compression fixed #507
+* account registration fix;
+* Polish translation added, Arabic, German, Spanish, Japanese, Portuguese (Portugal) and Russian translations updated;
+* link to "translators page" updated.
+
 h2. 1.0.25 (release date 2015-07-08)
 
 * Portuguese (Brazilian) translation added, Portuguese (Portugal), French and Arabic translations updated.

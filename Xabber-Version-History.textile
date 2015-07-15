@@ -1,5 +1,9 @@
 h1. Xabber Version History
 
+h2. 1.0.29 (release date 2015-07-15)
+
+* Belarusian and Hungarian translations added, Portuguese (Portugal) and Serbian translations updated.
+
 h2. 1.0.28 (release date 2015-07-14)
 
 * pull requests #506 #508 #510 merged (conferences improvements and port and priority input validation);

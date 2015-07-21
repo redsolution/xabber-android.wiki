@@ -1,5 +1,10 @@
 h1. Xabber Version History
 
+h2. 1.0.31 (release date 2015-07-21)
+
+* MUC: message from other clients with same nickname are shown as own messages. No notification shown. #150 #265 #272;
+* Italian and Slovak translations added.
+
 h2. 1.0.30 (release date 2015-07-17)
 
 * new Beta icon and logo;

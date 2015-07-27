@@ -1,5 +1,10 @@
 h1. Xabber Version History
 
+h2. 1.0.33 (release date 2015-07-27)
+
+* Conferences adding improved: list of conferences could be retrieved from server;
+* Dutch translation added, German, French and Italian translations updated.
+
 h2. 1.0.31 (release date 2015-07-21)
 
 * MUC: message from other clients with same nickname are shown as own messages. No notification shown. #150 #265 #272;

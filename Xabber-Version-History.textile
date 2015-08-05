@@ -1,5 +1,12 @@
 h1. Xabber Version History
 
+h2. 1.0.37 (release date 2015-08-05)
+
+WARNING! Possible very unstable update, be careful!
+* Smack version updated up to 4.1.3. Proxies (except Orbot) would not work. Other strange behavior also possible. Please write us about all problems! Thanks!
+* vCard (user info) editing now available! You can make avatar using camera (permission added);
+* Czech translation added. Spanish, French, Hungarian, Japanese, Polish, Portuguese,  Portuguese Brazilian, Russian and Slovak translations updated.
+
 h2. 1.0.33 (release date 2015-07-27)
 
 * Conferences adding improved: list of conferences could be retrieved from server;

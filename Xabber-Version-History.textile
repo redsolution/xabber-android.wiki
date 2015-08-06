@@ -1,6 +1,11 @@
 h1. Xabber Version History
 
-h2. 1.0.37 (release date 2015-08-05)
+h2. 1.0.39 (release date 2015-08-06)
+
+* fixed crash on contact info view while disconnected;
+* vCard editing improved.
+
+h2. 1.0.38 (release date 2015-08-05)
 
 WARNING! Possible very unstable update, be careful!
 * Smack version updated up to 4.1.3. Proxies (except Orbot) would not work. Other strange behavior also possible. Please write us about all problems! Thanks!

@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.42 (release date 2015-08-27)
+
+* connection process should be improved (waiting for feedback from those, who have problems);
+* conferences improved: occupant list, private chats;
+* translations updated.
+
 h2. 1.0.39 (release date 2015-08-06)
 
 * fixed crash on contact info view while disconnected;

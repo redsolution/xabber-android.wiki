@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.44 (release date 2015-09-04)
+
+* emoticons;
+* connection error pop-up messages disabled by default;
+* resource auto generation disabled (as it was earlier).
+
 h2. 1.0.42 (release date 2015-08-27)
 
 * connection process should be improved (waiting for feedback from those, who have problems);

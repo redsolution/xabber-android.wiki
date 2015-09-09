@@ -1,5 +1,13 @@
 h1. Xabber Version History
 
+h2. 1.0.45 (release date 2015-09-09)
+
+* contact subscription request crash fixed;
+* emoticons keyboard improved;
+* certificate check could be disabled;
+* typing notifications improved;
+* message receiving bug fixed.
+
 h2. 1.0.44 (release date 2015-09-04)
 
 * emoticons;

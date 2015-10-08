@@ -1,5 +1,13 @@
 h1. Xabber Version History
 
+h2. 1.0.51 (release date 2015-10-08)
+
+* File links got parsed and can be downloaded, images are shown in chat;
+* HTTP file upload (XEP-0363) implementation;
+* avatar updating hashes improved (XEP-0153);
+* "delivery reports" for conferences;
+* Swedish and Turkish translations added. Other translations updated (thanks to translators!).
+
 h2. 1.0.45 (release date 2015-09-09)
 
 * contact subscription request crash fixed;

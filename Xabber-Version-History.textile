@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.53 (release date 2015-10-13)
+
+* MUC: private chats, conference information, etc;
+* capital letters file extensions problem fixed; 
+* Spanish, Italian, Japanese, Portuguese and Slovak translations updated.
+
 h2. 1.0.51 (release date 2015-10-08)
 
 * File links got parsed and can be downloaded, images are shown in chat;

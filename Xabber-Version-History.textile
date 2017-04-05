@@ -1,5 +1,15 @@
 h1. Xabber Version History
 
+h2. 1.0.168 (release date 2017-04-05)
+
+* based on Smack 4.2.0 (+ snapshot fixes);
+* Stream Management support;
+* MAM support;
+* improved support for Message Carbons;
+* updated translations;
+* other smaller fixes and improvements.
+
+
 h2. 1.0.74 (release date 2015-12-28)
 
 * Several critical bugs fixed.

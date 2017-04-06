@@ -1,5 +1,10 @@
 h1. Xabber Version History
 
+h2. 1.0.169 (release date 2017-04-06)
+
+* fix important fatal crashes related to multi user chats and connection process;
+* show full exception stacktrace in "connection error" dialog and allow to select text.
+
 h2. 1.0.168 (release date 2017-04-05)
 
 * based on Smack 4.2.0 (+ snapshot fixes);

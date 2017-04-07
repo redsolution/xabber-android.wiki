@@ -1,5 +1,19 @@
 h1. Xabber Version History
 
+h2. 1.0.171 (release date 2017-04-07)
+
+* disable (until fixed) DIGEST-MD5 authentication - can help connect to jabberd2 servers;
+* fix crashes;
+* add clear history confirmation dialog;
+* update translations.
+
+h2. 1.0.170 (release date 2017-04-06)
+
+* many small bugs fixed;
+* no more camera permission;
+* translations updated;
+* message carbons turned on by default for all.
+
 h2. 1.0.169 (release date 2017-04-06)
 
 * fix important fatal crashes related to multi user chats and connection process;

@@ -1,5 +1,11 @@
 h1. Xabber Version History
 
+h2. 1.0.173 (release date 2017-04-10)
+
+* add DNS resolver selection, set dnsjava as default - should fix connection problems for some users;
+* fix crashes;
+* add Catalan and update other translations.
+
 h2. 1.0.171 (release date 2017-04-07)
 
 * disable (until fixed) DIGEST-MD5 authentication - can help connect to jabberd2 servers;

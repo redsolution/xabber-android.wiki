@@ -1,5 +1,31 @@
 h1. Xabber Version History
 
+h2. 2.0.0 (release data 2017-04-12)
+
+Changes compared to previous main Google Play version 1.0.30:
+
++ Stream Management 
++ Message Archive Management
++ Smack 4.2.0
++ Message Carbons
++ New translations
++ Dark theme
++ vCard editing
++ HTTP upload
++ View Server information
++ Contact blocking
++ Apple Emoji
+- Removed account registration because of user abuse
+- Removed Gtalk support (Curse your sudden but inevitable betrayal, Google!)
++ Verbose error logging
++ New debug options, crashlytics support (Google Play version only)
+
+h2. 1.0.174 (release date 2017-04-11)
+
+* add "crash and diagnostics data" dialog;
+* fix "exit bug";
+* update translations. 
+
 h2. 1.0.173 (release date 2017-04-10)
 
 * add DNS resolver selection, set dnsjava as default - should fix connection problems for some users;

@@ -1,6 +1,6 @@
 h1. Xabber Version History
 
-h2. 2.0.0 (release data 2017-04-12)
+h2. 2.0.0 (release date 2017-04-12)
 
 Changes compared to previous main Google Play version 1.0.30:
 

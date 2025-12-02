@@ -1,594 +1,594 @@
-h1. Xabber Version History
+اچ۱. تاریخچه نسخه Xabber
 
-h2. 2.0.0 (release date 2017-04-12)
+اچ۲. 2.0.0 (تاریخ انتشار 2017-04-12)
 
-Changes compared to previous main Google Play version 1.0.30:
+تغییرات نسبت به نسخه اصلی قبلی Google Play نسخه 1.0.30:
 
-+ Stream Management 
-+ Message Archive Management
-+ Smack 4.2.0
-+ Message Carbons
-+ New translations
-+ Dark theme
-+ vCard editing
-+ HTTP upload
-+ View Server information
-+ Contact blocking
-+ Apple Emoji
-- Removed account registration because of user abuse
-- Removed Gtalk support (Curse your sudden but inevitable betrayal, Google!)
-+ Verbose error logging
-+ New debug options, crashlytics support (Google Play version only)
++ مدیریت جریان 
++ مدیریت آرشیو پیام
++ اسمک 4.2.0
++ کربن پیام
++ ترجمه های جدید
++ تم تاریک
++ ویرایش vCard
++ HTTP آپلود
++ مشاهده اطلاعات Server
++ مسدود کردن تماس
++ ایموجی اپل
++ ثبت حساب با لوگو مخصوص حساب و تمام اطلاعات حساب در پروفایل من وحساب من بصورت مخفی وفقط در دسترس خودم باشد.
+ـ پشتیبانی حذف شده Gtalk (لعنت به خیانت ناگهانی اما اجتناب ناپذیر خود، گوگل!)
++ ثبت خطای Verbose
++ گزینه های جدید اشکال زدایی، پشتیبانی از crashlytics (فقط نسخه Google Play)
 
-h2. 1.0.174 (release date 2017-04-11)
+اچ۲. 1.0.174 (تاریخ انتشار 2017-04-11)
 
-* add "crash and diagnostics data" dialog;
-* fix "exit bug";
-* update translations. 
+* گفتگوی "خراش و داده های تشخیصی" را اضافه کنید.
+* رفع "اشکال خروج"؛
+* به روز رسانی ترجمه ها. 
 
-h2. 1.0.173 (release date 2017-04-10)
+اچ۲. 1.0.173 (تاریخ انتشار 2017-04-10)
 
-* add DNS resolver selection, set dnsjava as default - should fix connection problems for some users;
-* fix crashes;
-* add Catalan and update other translations.
+* اضافه کردن انتخاب حل کننده DNS، تنظیم dnsjava به عنوان پیش فرض - باید مشکلات اتصال را برای برخی از کاربران برطرف کند.
+* رفع خرابی ها؛
+* اضافه کردن کاتالان و به روز رسانی ترجمه های دیگر.
 
-h2. 1.0.171 (release date 2017-04-07)
+اچ۲. 1.0.171 (تاریخ انتشار 2017-04-07)
 
-* disable (until fixed) DIGEST-MD5 authentication - can help connect to jabberd2 servers;
-* fix crashes;
-* add clear history confirmation dialog;
-* update translations.
+* غیر فعال کردن (تا زمانی که ثابت) احراز هویت DIGEST-MD5 - می تواند به اتصال به سرورهای jabberd2 کمک کند.
+* رفع خرابی ها؛
+* اضافه کردن گفتگوی تأیید تاریخچه واضح.
+* به روز رسانی ترجمه ها.
 
-h2. 1.0.170 (release date 2017-04-06)
+اچ۲. 1.0.170 (تاریخ انتشار 2017-04-06)
 
-* many small bugs fixed;
-* no more camera permission;
-* translations updated;
-* message carbons turned on by default for all.
+* بسیاری از اشکالات کوچک برطرف شد.
+* دیگر اجازه دوربین وجود ندارد.
+* ترجمه ها به روز شدند.
+* کربن های پیام به طور پیش فرض برای همه روشن شدند.
 
-h2. 1.0.169 (release date 2017-04-06)
+اچ۲. 1.0.169 (تاریخ انتشار 2017-04-06)
 
-* fix important fatal crashes related to multi user chats and connection process;
-* show full exception stacktrace in "connection error" dialog and allow to select text.
+* رفع خرابی های مهلک مهم مربوط به چت های چند کاربر و فرآیند اتصال؛
+* stacktrace استثنای کامل را در گفتگوی "خطای اتصال" نشان دهید و اجازه انتخاب متن را بدهید.
 
-h2. 1.0.168 (release date 2017-04-05)
+اچ۲. 1.0.168 (تاریخ انتشار 2017-04-05)
 
-* based on Smack 4.2.0 (+ snapshot fixes);
-* Stream Management support;
-* MAM support;
-* improved support for Message Carbons;
-* updated translations;
-* other smaller fixes and improvements.
+* بر اساس Smack 4.2.0 (+ رفع عکس فوری);
+* پشتیبانی مدیریت جریان؛
+* پشتیبانی MAM؛
+* پشتیبانی بهبود یافته برای کربن پیام.
+* ترجمه های به روز شده؛
+* سایر اصلاحات و بهبودهای کوچکتر.
 
 
-h2. 1.0.74 (release date 2015-12-28)
+اچ۲. 1.0.74 (تاریخ انتشار 2015-12-28)
 
-* Several critical bugs fixed.
+* چندین اشکال مهم برطرف شد.
 
-h2. 1.0.73 (release date 2015-12-22) 
+اچ۲. 1.0.73 (تاریخ انتشار 2015-12-22) 
 
-* sending account presence fixed (status, priority, etc) #590;
-* Smack parsing exception now just logged without disconnection;
-* XEP-0352: Client State Indication implementation (thanks to Ricki Hirner).
+* ارسال وجود حساب ثابت (وضعیت، اولویت و غیره) #590;
+* استثنای تجزیه اسمک اکنون بدون قطع شدن ثبت شده است.
+* XEP-0352: اجرای Client State Indication (با تشکر از Ricki Hirner).
 
-h2. 1.0.72 (release date 2015-12-17) 
+اچ۲. 1.0.72 (تاریخ انتشار 2015-12-17) 
 
-* dark theme added;
-* roster and presence subscription mechanism changed - more Smack used.
+* تم تاریک اضافه شد.
+* فهرست و مکانیسم اشتراک حضور تغییر کرد - Smack بیشتری استفاده کرد.
 
-h2. 1.0.63 (release date 2016-11-29)
+اچ۲. 1.0.63 (تاریخ انتشار 2016-11-29)
 
-* Build error fixed (correct gradle build tools verion in MemorizingTrustManager submodule).
+* خطای ساخت برطرف شد (نسخه صحیح ابزارهای ساخت گرادل در زیر ماژول MemorizingTrustManager).
 
-h2. 1.0.62 (release date 2015-11-27)
+اچ۲. 1.0.62 (تاریخ انتشار 2015-11-27)
 
-* roster problems (groups, alises, remove/add) fixed;
-* Android 6 permissions;
-* fix connection for servers with Message Archive #521;
-* XEP-0191: Blocking Command implemented;
-* Smack updated to 4.1.5;
-* plain text auth option;
-* account settings screen changed;
-* some dialogs updated;
-* translations updated;
-* number of other small fixes and improvements.
+* مشکلات فهرست (گروه ها، آلیس ها، حذف/افزودن) رفع شد.
+* اندروید 6 مجوز;
+* رفع اتصال سرورها با آرشیو پیام شماره 521.
+* XEP-0191: دستور مسدود کردن اجرا شد.
+* اسمک به 4.1.5 به روز شد.
+* گزینه تأیید متن ساده؛
+* صفحه تنظیمات حساب تغییر کرد.
+* برخی از گفتگوها به روز شد.
+* ترجمه ها به روز شدند.
+* تعداد اصلاحات و بهبودهای کوچک دیگر.
 
-h2. 1.0.53 (release date 2015-10-13)
+اچ۲. 1.0.53 (تاریخ انتشار 2015-10-13)
 
-* MUC: private chats, conference information, etc;
-* capital letters file extensions problem fixed; 
-* Spanish, Italian, Japanese, Portuguese and Slovak translations updated.
+* MUC: چت های خصوصی، اطلاعات کنفرانس و غیره.
+* مشکل پسوند فایل حروف بزرگ برطرف شد. 
+* ترجمه های اسپانیایی، ایتالیایی، ژاپنی، پرتغالی و اسلواکی به روز شد.
 
-h2. 1.0.51 (release date 2015-10-08)
+اچ۲. 1.0.51 (تاریخ انتشار 2015-10-08)
 
-* File links got parsed and can be downloaded, images are shown in chat;
-* HTTP file upload (XEP-0363) implementation;
-* avatar updating hashes improved (XEP-0153);
-* "delivery reports" for conferences;
-* Swedish and Turkish translations added. Other translations updated (thanks to translators!).
+* پیوندهای فایل تجزیه شده و قابل دانلود هستند، تصاویر در چت نشان داده می شوند.
+* اجرای آپلود فایل HTTP (XEP-0363);
+* هش های به روز رسانی آواتار بهبود یافته است (XEP-0153);
+* "گزارش های تحویل" برای کنفرانس ها؛
+* ترجمه سوئدی و ترکی اضافه شد. ترجمه های دیگر به روز شد (با تشکر از مترجمان!).
 
-h2. 1.0.45 (release date 2015-09-09)
+اچ۲. 1.0.45 (تاریخ انتشار 2015-09-09)
 
-* contact subscription request crash fixed;
-* emoticons keyboard improved;
-* certificate check could be disabled;
-* typing notifications improved;
-* message receiving bug fixed.
+* درخواست اشتراک تماس رفع شد.
+* صفحه کلید شکلک ها بهبود یافته است.
+* چک گواهی می تواند غیرفعال شود.
+* تایپ اعلان ها بهبود یافته است.
+* اشکال دریافت پیام برطرف شد.
 
-h2. 1.0.44 (release date 2015-09-04)
+اچ۲. 1.0.44 (تاریخ انتشار 2015-09-04)
 
-* emoticons;
-* connection error pop-up messages disabled by default;
-* resource auto generation disabled (as it was earlier).
+* شکلک ها؛
+* خطای اتصال پیام های پاپ آپ به طور پیش فرض غیرفعال است.
+* تولید خودکار منبع غیرفعال شد (همانطور که قبلا بود).
 
-h2. 1.0.42 (release date 2015-08-27)
+اچ۲. 1.0.42 (تاریخ انتشار 2015-08-27)
 
-* connection process should be improved (waiting for feedback from those, who have problems);
-* conferences improved: occupant list, private chats;
-* translations updated.
+* فرآیند اتصال باید بهبود یابد (در انتظار بازخورد از کسانی که مشکل دارند).
+* کنفرانس ها بهبود یافتند: لیست ساکنان، چت های خصوصی.
+* ترجمه ها به روز شد.
 
-h2. 1.0.39 (release date 2015-08-06)
+اچ۲. 1.0.39 (تاریخ انتشار 2015-08-06)
 
-* fixed crash on contact info view while disconnected;
-* vCard editing improved.
+* خرابی در نمای اطلاعات تماس در حین قطع شدن ثابت شد.
+* ویرایش کارت مجازی بهبود یافت.
 
-h2. 1.0.38 (release date 2015-08-05)
+اچ۲. 1.0.38 (تاریخ انتشار 2015-08-05)
 
-WARNING! Possible very unstable update, be careful!
-* Smack version updated up to 4.1.3. Proxies (except Orbot) would not work. Other strange behavior also possible. Please write us about all problems! Thanks!
-* vCard (user info) editing now available! You can make avatar using camera (permission added);
-* Czech translation added. Spanish, French, Hungarian, Japanese, Polish, Portuguese,  Portuguese Brazilian, Russian and Slovak translations updated.
+هشدار! آپدیت احتمالی بسیار ناپایدار، مراقب باشید!
+* نسخه اسمک تا 4.1.3 به روز شد. پروکسی ها (به جز Orbot) کار نمی کنند. رفتارهای عجیب دیگری نیز ممکن. لطفا در مورد همه مشکلات برای ما بنویسید! با تشکر!
+* ویرایش کارت مجازی (اطلاعات کاربر) اکنون در دسترس است! شما می توانید آواتار را با استفاده از دوربین بسازید (مجوز اضافه شده);
+* ترجمه چک اضافه شد. ترجمه های اسپانیایی، فرانسوی، مجارستانی، ژاپنی، لهستانی، پرتغالی، پرتغالی برزیلی، روسی و اسلواکی به روز شد.
 
-h2. 1.0.33 (release date 2015-07-27)
+اچ۲. 1.0.33 (تاریخ انتشار 2015-07-27)
 
-* Conferences adding improved: list of conferences could be retrieved from server;
-* Dutch translation added, German, French and Italian translations updated.
+* کنفرانس هایی که بهبود یافته اند: لیست کنفرانس ها را می توان از سرور بازیابی کرد.
+* ترجمه هلندی اضافه شد، ترجمه های آلمانی، فرانسوی و ایتالیایی به روز شد.
 
-h2. 1.0.31 (release date 2015-07-21)
+اچ۲. 1.0.31 (تاریخ انتشار 2015-07-21)
 
-* MUC: message from other clients with same nickname are shown as own messages. No notification shown. #150 #265 #272;
-* Italian and Slovak translations added.
+* MUC: پیام سایر مشتریان با همان نام مستعار به عنوان پیام های خود نشان داده می شود. هیچ اعلانی نشان داده نشده است. #150 #265 #272;
+* ترجمه ایتالیایی و اسلواکی اضافه شد.
 
-h2. 1.0.30 (release date 2015-07-17)
+اچ۲. 1.0.30 (تاریخ انتشار 2015-07-17)
 
-* new Beta icon and logo;
-* ongoing notification fixed (then accounts connecting);
-* "You have joined chat as <nickname>" conferences message fixed;
-* French translation updated.
+* نماد و لوگوی جدید بتا؛
+* اطلاع رسانی مداوم ثابت شد (سپس حساب ها متصل می شوند).
+* "شما به چت پیوستید به عنوان <nickname>" پیام کنفرانس ها ثابت شد.
+* ترجمه فرانسوی به روز شد.
 
-h2. 1.0.29 (release date 2015-07-15)
+اچ۲. 1.0.29 (تاریخ انتشار 2015-07-15)
 
-* Belarusian and Hungarian translations added, Portuguese (Portugal) and Serbian translations updated.
+* ترجمه های بلاروسی و مجارستانی اضافه شد، ترجمه های پرتغالی (پرتغال) و صربی به روز شد.
 
-h2. 1.0.28 (release date 2015-07-14)
+اچ۲. 1.0.28 (تاریخ انتشار 2015-07-14)
 
-* pull requests #506 #508 #510 merged (conferences improvements and port and priority input validation);
-* compression fixed #507
-* account registration fix;
-* Polish translation added, Arabic, German, Spanish, Japanese, Portuguese (Portugal) and Russian translations updated;
-* link to "translators page" updated.
+* درخواست های کششی #506 #508 #510 ادغام شدند (بهبود کنفرانس ها و اعتبار سنجی ورودی پورت و اولویت).
+* فشرده سازی ثابت #507
+* رفع ثبت حساب؛
+* ترجمه لهستانی اضافه شد، ترجمه های عربی، آلمانی، اسپانیایی، ژاپنی، پرتغالی (پرتغال) و روسی به روز شد.
+* پیوند به "صفحه مترجمان" به روز شد.
 
-h2. 1.0.25 (release date 2015-07-08)
+اچ۲. 1.0.25 (تاریخ انتشار 2015-07-08)
 
-* Portuguese (Brazilian) translation added, Portuguese (Portugal), French and Arabic translations updated.
+* ترجمه پرتغالی (برزیلی) اضافه شد، ترجمه های پرتغالی (پرتغال)، فرانسوی و عربی به روز شد.
 
-h2. 1.0.24 (release date 2015-07-03)
+اچ۲. 1.0.24 (تاریخ انتشار 2015-07-03)
 
-* Portuguese (Portugal) translation added. Ukrainian, German and Serbian translations updated.
+* ترجمه پرتغالی (پرتغال) اضافه شد. ترجمه های اوکراینی، آلمانی و صربی به روز شد.
 
-h2. 1.0.23 (release date 2015-07-01)
+اچ۲. 1.0.23 (تاریخ انتشار 2015-07-01)
 
-* Ukrainian translation added. German, French, Serbian, Spanish and Japanese translations updated;
-* contact list options menu (top-right corner) disappearing should be fixed;
-* bar code scanner interaction (used in OTR fingerprint) updated.
+* ترجمه اوکراینی اضافه شد. ترجمه های آلمانی، فرانسوی، صربی، اسپانیایی و ژاپنی به روز شد.
+* منوی گزینه های لیست تماس (گوشه بالا سمت راست) که ناپدید می شوند باید برطرف شوند.
+* تعامل اسکنر بارکد (مورد استفاده در اثر انگشت OTR) به روز شد.
 
-h2. 1.0.22 (release date 2015-06-24)
+اچ۲. 1.0.22 (تاریخ انتشار 2015-06-24)
 
-* "Taskbar icon" option fixed (#483);
-* OTR session refreshed, when contact goes offline (#413); 
-* German, Serbian and Chinese Traditional translations added;
-* French, Chinese Simplified, Spanish and Arabic translations updated.
+* گزینه "نماد نوار وظیفه" ثابت شد (#483);
+* جلسه OTR به روز شد، زمانی که تماس آفلاین شد (#413); 
+* ترجمه های سنتی آلمانی، صربی و چینی اضافه شد.
+* ترجمه های فرانسوی، چینی ساده شده، اسپانیایی و عربی به روز شد.
 
-h2. 1.0.21 (release date 2015-06-17)
+اچ۲. 1.0.21 (تاریخ انتشار 2015-06-17)
 
-* French translation added, Chinese simplified updated;
-* correct behavior on phone shutdown/restart;
-* fix for "you" position in RTL (Arabic).
+* ترجمه فرانسوی اضافه شد، چینی ساده شده به روز شد.
+* رفتار صحیح در خاموش کردن/راه اندازی مجدد تلفن؛
+* رفع موقعیت "شما" در RTL (عربی).
 
-h2. 1.0.20 (release date 2015-06-16)
+اچ۲. 1.0.20 (تاریخ انتشار 2015-06-16)
 
-* Arabic, Spanish, Chinese Simplified and Japanese translations added (thanks to our translation team of volunteers); 
-* new "about" screen;
-* minor changes and fixes.
+* ترجمه های عربی، اسپانیایی، چینی ساده شده و ژاپنی اضافه شده است (با تشکر از تیم ترجمه داوطلبان ما); 
+* صفحه جدید "درباره"؛
+* تغییرات و اصلاحات جزئی.
 
-h2. 1.0.19 (release date 2015-06-05)
+اچ۲. 1.0.19 (تاریخ انتشار 2015-06-05)
 
-* OTR bug fix: correct restart after one contact closes Xabber, Conversations stops connection, etc. If you have problems with OTR please contact us!
-* chat messages scroll fix;
-* "XMPP accounts" in side menu leads to accounts preferences screen;
-* google support libraries versions updated;
-* contact info view "up" button fixed.
+* رفع اشکال OTR: راه اندازی مجدد صحیح پس از بسته شدن یک مخاطب Xabber، مکالمات اتصال را متوقف می کند و غیره. اگر با OTR مشکل دارید لطفا با ما تماس بگیرید!
+* رفع اسکرول پیام های چت.
+* "حسابهای XMPP" در منوی کناری به صفحه تنظیمات برگزیده حسابها منتهی میشود.
+* نسخه های کتابخانه های پشتیبانی گوگل به روز شد.
+* اطلاعات تماس مشاهده دکمه "بالا".
 
-h2. 1.0.12 (release date 2015-05-25)
+اچ۲. 1.0.12 (تاریخ انتشار 2015-05-25)
 
-* hardware button menu text and background should be fixed now (please write to us, if you have problems with it!);
-* contact editor crash in some situations fixed;
-* "clear status history" was hidden on some devices;
-* wrong account color when starting from shortcut widget fixed;
-* wrong "entered text" typing notification removed.
+* متن منوی دکمه سخت افزاری و پس زمینه باید در حال حاضر ثابت شود (لطفا برای ما بنویسید، اگر با آن مشکل دارید!);
+* خرابی ویرایشگر تماس در برخی شرایط ثابت شده است.
+* "تاریخ وضعیت واضح" در برخی از دستگاه ها پنهان شده بود.;
+* رنگ حساب اشتباه هنگام شروع از ویجت میانبر ثابت شده است.
+* اعلان تایپ اشتباه "متن وارد شده" حذف شد.
 
-h2. 1.0.11 (release date 2015-05-21)
+اچ۲. 1.0.11 (تاریخ انتشار 2015-05-21)
 
-* notifications in current chat fixed;
-* service name returned back instead of hostname for cert validation;
-* back and up button leads to contact list from chat, if entered from notification;
-* phone menu button fixed on chat screen.
+* اعلان ها در چت فعلی ثابت شد.
+* نام سرویس به جای نام میزبان برای اعتبارسنجی گواهی بازگشت.
+* دکمه پشتیبان گیری و بالا منجر به لیست مخاطبین از چت می شود، اگر از اعلان وارد شود.
+* دکمه منوی تلفن ثابت در صفحه چت.
 
-h2. 1.0.10 (release date 2015-05-20)
+اچ۲. 1.0.10 (تاریخ انتشار 2015-05-20)
 
-* empty notifications during OTR session fixed;
-* contact name instead of resource name in status change notifications.
+* اعلانهای خالی در طول جلسه OTR ثابت شد.
+* نام تماس به جای نام منبع در اعلان های تغییر وضعیت.
 
-h2. 1.0.9 (release date 2015-05-19)
+اچ۲. 1.0.9 (تاریخ انتشار 2015-05-19)
 
-* updated left menu design;
-* improved "show message text in notification" chat preference;
-* bug fixes.
-Thank to Merijn Verstraaten @merijn for pull request.
+* طراحی منوی سمت چپ به روز شده؛
+* اولویت چت "نمایش متن پیام در اعلان" بهبود یافته است.
+* رفع اشکال.
+از Merijn Verstraaten @merijn برای درخواست کشش تشکر می کنم.
 
-h2. 1.0.8 (release date 2015-05-18)
+اچ۲. 1.0.8 (تاریخ انتشار 2015-05-18)
 
-* bug fixes
+* رفع اشکال
 
-h2. 1.0.7 (release date 2015-05-15)
+اچ۲. 1.0.7 (تاریخ انتشار 2015-05-15)
 
-* chat background changed and can be disabled;
-* bug fixes
+* پس زمینه چت تغییر کرده و می توان آن را غیرفعال کرد.
+* رفع اشکال
 
-h2. 1.0.6 (release date 2015-05-14)
+اچ۲. 1.0.6 (تاریخ انتشار 2015-05-14)
 
-* chat messages menu fixed and changed;
-* export chat crash fixed;
-* unused permissions removed;
-* other bug fixes.
+* منوی پیام های چت ثابت و تغییر کرد.
+* خرابی چت صادراتی رفع شد.
+* مجوزهای استفاده نشده حذف شدند.
+* سایر رفع اشکال.
 
-h2. 1.0.5 (release date 2015-05-13)
+اچ۲. 1.0.5 (تاریخ انتشار 2015-05-13)
 
-* clickable links bug fix;
-* removed spaces fix;
-* chat bottom autoscroll disabled
+* رفع اشکال پیوندهای قابل کلیک؛
+* رفع فضاهای حذف شده؛
+* چت autoscroll پایین غیر فعال
 
-h2. 1.0.3 (release date 2015-05-12)
+اچ۲. 1.0.3 (تاریخ انتشار 2015-05-12)
 
-* message carbons support (XEP-0280) Thanks to Simon Semenchikus and Ahmed El-Mahmoudy;
-* bug fixes.
+* پشتیبانی از کربن پیام (XEP-0280) با تشکر از سیمون سمنچیکوس و احمد المحمودی.
+* رفع اشکال.
 
-h2. 1.0.2 (release date 2015-04-30)
+اچ۲. 1.0.2 (تاریخ انتشار 2015-04-30)
 
-Hotfix. Preferences menu click crash fixed.
+هاتفیکس. منوی تنظیمات برگزیده روی خرابی کلیک کنید.
 
-h2. 1.0.1 (release date 2015-04-29)
+اچ۲. 1.0.1 (تاریخ انتشار 2015-04-29)
 
-Hotfix. 
+هاتفیکس. 
 
-h2. 1.0.0 (release date 2015-04-29)
+اچ۲. 1.0.0 (تاریخ انتشار 2015-04-29)
 
-* Completely new user interface with Material theme, floating action buttons, expandable toolbars, etc.
-Thanks to Ahmed El-Mahmoudy @aelmahmoudy for following:
-  ** In-band registration (XEP-0077)
-  ** New OTR implementation used (https://github.com/otr4j/otr4j)
-  ** DNS library version updated 
+* رابط کاربری کاملا جدید با موضوع Material، دکمه های عمل شناور، نوار ابزار قابل گسترش و غیره.
+با تشکر از احمد المحمودی @aelmahmoudy برای موارد زیر:
+  ** ثبت نام درون باند (XEP-0077)
+  ** پیاده سازی OTR جدید مورد استفاده (https://github.com/otr4j/otr4j)
+  ** نسخه کتابخانه DNS به روز شد 
 
-h2. 0.9.30f (release date 2015-01-15)
+اچ۲. 0.9.30f (تاریخ انتشار 2015-01-15)
 
-* New high resolution icon
-* Translations updated
-If you don't have menu button - touch and hold the recent apps button
+* نماد جدید با وضوح بالا
+* ترجمه ها به روز شد
+اگر دکمه منو ندارید - دکمه برنامه های اخیر را لمس کرده و نگه دارید
 
-h2. 0.9.30b (release date 2013-09-20)
+اچ۲. 0.9.30b (تاریخ انتشار 2013-09-20)
 
-* TOR support using Orbot
-* Proxy support
-* Belarusian, Persian, Italian, Portuguese, Ukrainian, Chinese - China, Chinese - Taiwan translations
-* Notification in Android 4+ fixed
-* Server side history fixed
-* Exit from Xabber fixed
-* Translations fixed
-* Minor fixes
-Thank you folks!
+* پشتیبانی TOR با استفاده از Orbot
+* پشتیبانی پروکسی
+* ترجمه های بلاروسی، فارسی، ایتالیایی، پرتغالی، اوکراینی، چینی - چینی، چینی - تایوان
+* اطلاع رسانی در اندروید 4+ رفع شد
+* تاریخچه سمت سرور ثابت شد
+* خروج از Xabber ثابت است
+* ترجمه ها ثابت شد
+* اصلاحات جزئی
+ممنون مردم!
 
-h2. 0.9.29a (release date 2013-01-30)
+اچ۲. 0.9.29a (تاریخ انتشار 2013-01-30)
 
-* Source Codes of Xabber are now available on GitHub
-* Czech translations\n+ Call attention feature
-* Notifications based on key phrase
-* Option to disable typing notifications
-* List of occupants in a chat room (view only)
-* Multiple minor fixes
-* Multiple translations fixed
+* کدهای منبع Xabber اکنون در GitHub در دسترس هستند
+* ترجمه های چک\n+ ویژگی توجه را جلب کنید
+* اعلانها بر پایه عبارت کلیدی
+* گزینه ای برای غیرفعال کردن تایپ اعلان ها
+* لیست ساکنان یک اتاق گفتگو (فقط مشاهده)
+* اصلاحات جزئی متعدد
+* ترجمه های متعدد ثابت است
 
-Thank you folks!
+ممنون مردم!
 
-h2. 0.9.28d (release date 2012-12-24)
+اچ۲. 0.9.28d (تاریخ انتشار 2012-12-24)
 
-We are happy to announce that source code of Xabber will be released in January 2013 under GNU GPLv3 license!
-Merry Christmas everyone!
+ما خوشحالیم که اعلام کنیم کد منبع Xabber در ژانویه 2013 تحت مجوز GNU GPLv3 منتشر خواهد شد!
+کریسمس همگی مبارک!
 
-h2. 0.9.28c (release date 2012-12-19)
+اچ۲. 0.9.28c (تاریخ انتشار 2012-12-19)
 
-Merry Christmas! 
+کريسمس مبارک! 
 
-* Dutch, Slovak, Turkish, Chinese translations 
-* Message archive support (Prosody plug-in is recommended on the server side) 
-* Per account history settings 
-* Copy OTR fingerprint to the clipboard 
-* Server certificate validation fixed 
-* Reduced reconnection traffic 
-* Notifications in conferences fixed 
-* List of active chat fixed 
-* Message delivery receipts fixed 
-* Typing notifications fixed 
-* Minor fixes 
-* Multiple translations fixed 
+* ترجمه هلندی، اسلواکی، ترکی، چینی 
+* پشتیبانی از آرشیو پیام (پلاگین Prosody در سمت سرور توصیه می شود) 
+* بر اساس تنظیمات تاریخچه حساب 
+* اثر انگشت OTR را در کلیپ بورد کپی کنید 
+* اعتبار سنجی گواهی سرور ثابت شد 
+* کاهش ترافیک اتصال مجدد 
+* اطلاعیه ها در کنفرانس ها ثابت شد 
+* لیست چت فعال ثابت شد 
+* رسیدهای تحویل پیام ثابت شد 
+* تایپ اعلان ها ثابت شد 
+* اصلاحات جزئی 
+* ترجمه های متعدد ثابت است 
 
-Thank you guys!
+ممنون بچه ها!
 
-h2. 0.9.27a (release date 2012-07-13)
+اچ۲. 0.9.27a (تاریخ انتشار 2012-07-13)
 
-* Vote for open source
+* به منبع باز رای دهید
 
-h2. 0.9.27 (release date 2012-07-12)
+اچ۲. 0.9.27 (تاریخ انتشار 2012-07-12)
 
-* OTR (Off-The-Record) encryption support
-* Check for the server certificate option
-* Legacy SSL authorization option
-* Message delivery receipts
-* Vibro settings for each chat
-* Activity based statuses improved
-* Status based priority support
-* Fixed connection issues for Windows Live Messenger (MSN) and vk chat
-* Notification icons for Android 4+ fixed
-* SRV lookup and DNS round robin improved
-* Translations fixed (Thank you folks!)
+* پشتیبانی از رمزگذاری OTR (Off-The-Record)
+* گزینه گواهی سرور را بررسی کنید
+* گزینه مجوز SSL قدیمی
+* رسید تحویل پیام
+* تنظیمات Vibro برای هر چت
+* وضعیت های مبتنی بر فعالیت بهبود یافته است
+* پشتیبانی اولویت مبتنی بر وضعیت
+* رفع مشکلات اتصال برای Windows Live Messenger (MSN) و چت vk
+* آیکون های اطلاع رسانی برای اندروید 4+ ثابت
+* جستجوی SRV و دور رفت DNS بهبود یافته است
+* ترجمه ها ثابت شد (ممنون مردم!)
 
-h2. 0.9.26f (release date 2012-06-01)
+اچ۲. 0.9.26f (تاریخ انتشار 2012-06-01)
 
-* Chat scrolling issue fixed
-* Minor fixes
+* مشکل پیمایش چت برطرف شد
+* اصلاحات جزئی
 
-h2. 0.9.26e (release date 2012-05-25)
+اچ۲. 0.9.26e (تاریخ انتشار 2012-05-25)
 
-* Chat scrolling issue fixed
-* Minor fixes
+* مشکل پیمایش چت برطرف شد
+* اصلاحات جزئی
 
-h2. 0.9.26d (release date 2012-05-24)
+اچ۲. 0.9.26d (تاریخ انتشار 2012-05-24)
 
-* Chat scrolling issue fixed
-* Minor fixes
+* مشکل پیمایش چت برطرف شد
+* اصلاحات جزئی
 
-h2. 0.9.26c (release date 2012-05-24)
+اچ۲. 0.9.26c (تاریخ انتشار 2012-05-24)
 
-* Customize font size in chat
-* Notification options for each contact
-* Typing-notification
-* Shortcut to a chat on home screen
-* Displaying a message on a new line option
-* Chat speedup
-* Chat scrolling fixed
-* Notifications fixed
-* Loading invalid avatars fixed
-* Minor fixes
+* سفارشی کردن اندازه فونت در چت
+* گزینه های اطلاع رسانی برای هر مخاطب
+* تایپ-اعلان
+* میانبر برای چت در صفحه اصلی
+* نمایش یک پیام بر روی گزینه خط جدید
+* افزایش سرعت چت
+* پیمایش چت ثابت شد
+* اعلان ها ثابت شد
+* بارگیری آواتارهای نامعتبر ثابت شد
+* اصلاحات جزئی
 
-h2. 0.9.25a (release date 2012-05-05)
+اچ۲. 0.9.25a (تاریخ انتشار 2012-05-05)
 
-* View contact's information (vCard and online resourses)
-* Show contact's client software icon in contact list
-* Now everybody can see, that you are using Xabber VIP version :)
-* Option to notify on the first message only in a chat
-* Option not to show message text in notification area
-* Option to reset “Show offline contacts” settings
-* Ping support
-* Minor fixes
+* مشاهده اطلاعات مخاطبین (vCard و منابع آنلاین)
+* نمایش نماد نرم افزار مشتری مخاطب در لیست مخاطبین
+* اکنون همه می توانند ببینند که شما از نسخه VIP Xabber استفاده می کنید:)
+* گزینه ای برای اطلاع رسانی در اولین پیام فقط در یک چت
+* گزینه عدم نمایش متن پیام در ناحیه اعلان
+* گزینه ای برای بازنشانی “نمایش مخاطبین آفلاین” تنظیمات
+* پشتیبانی از پینگ
+* اصلاحات جزئی
 
-h2. 0.9.24c (release date 2012-04-28)
+اچ۲. ۰٫۹٫۲۴c (تاریخ انتشار ۲۸-۰۴-۲۰۱۲)
 
-* Minor fix for vip version
+* رفع جزئی برای نسخه vip
 
-h2. 0.9.24b (release date 2012-04-28)
+اچ۲. 0.9.24b (تاریخ انتشار 2012-04-28)
 
-* Integration into Android accounts and contacts 
-* Share using Xabber 
-* Quick contacts in Xabber 
-* Focus on input field when opening chat 
-* Do not keep password option 
-* Merge "Google Talk" and "Google Talk for Domains" account types 
-* Icon in honor of International Workers' Day 
-* "Use custom host" connection option fixed 
-* Black screen on clear notification fixed 
+* ادغام در حساب ها و مخاطبین اندروید 
+* با استفاده از Xabber به اشتراک بگذارید 
+* مخاطبین سریع در Xabber 
+* هنگام باز کردن چت روی فیلد ورودی تمرکز کنید 
+* گزینه رمز عبور را نگه ندارید 
+* انواع حساب های "Google Talk" و "Google Talk for Domains" را ادغام کنید 
+* نماد به افتخار روز جهانی کارگر 
+* گزینه اتصال "استفاده از میزبان سفارشی" ثابت است 
+* صفحه سیاه در اعلان واضح ثابت است 
 
-NB: New permissions will be required.
+توجه: مجوزهای جدید مورد نیاز خواهد بود.
 
-h2. 0.9.23a (release date 2012-04-10)
+اچ۲. 0.9.23a (تاریخ انتشار 2012-04-10)
 
-* Windows Live Messenger support (Android 2.2 or higher required)
-* Odnoklassniki support
-* Prevent WiFi from been disabled
-* Move "Close all chats" to the option menu
-* Xabber is now available on Amazon Appstore
-* Fixed notifications on Android 4.0.3+
-* Minor fixes
+* پشتیبانی از Windows Live Messenger (نیاز به اندروید 2.2 یا بالاتر)
+* پشتیبانی Odnoklassniki
+* جلوگیری از غیرفعال شدن WiFi
+* "بستن همه چت ها" را به منوی گزینه منتقل کنید
+* Xabber اکنون در فروشگاه Appstore آمازون در دسترس است
+* اعلان های ثابت در اندروید 4.0.3+
+* اصلاحات جزئی
 
-NB: Preventing WiFi from been disabled will reduce battery life. You can disable this function in application settings.
+نکته: جلوگیری از غیرفعال شدن WiFi باعث کاهش عمر باتری می شود. شما می توانید این عملکرد را در تنظیمات برنامه غیر فعال کنید.
 
-h2. 0.9.22 (release date 2012-03-13)
+اچ۲. 0.9.22 (تاریخ انتشار 2012-03-13)
 
-* Design update
-* Hardware search button support
-* Unreasonable disconnect error fixed
-* Export large message history fixed
-* Minor fixes
+* به روز رسانی طراحی
+* پشتیبانی از دکمه جستجوی سخت افزار
+* خطای قطع نامعقول برطرف شد
+* صادرات تاریخچه پیام بزرگ ثابت
+* اصلاحات جزئی
 
-NB: New permission needed for better connection management
+توجه: مجوز جدید برای مدیریت بهتر اتصال مورد نیاز است
 
-h2. 0.9.21 (release date 2012-01-06)
+اچ۲. 0.9.21 (تاریخ انتشار 2012-01-06)
 
-* Critical reconnect loop bug fixed 
-* Minor fixes
+* اشکال حلقه اتصال مجدد بحرانی برطرف شد 
+* اصلاحات جزئی
 
-h2. 0.9.20 (release date 2011-12-30)
+اچ۲. 0.9.20 (تاریخ انتشار 2011-12-30)
 
-* Option to hide state change in conferences
-* Minor bug fix in chat
-* Minor packet processing fix
+* گزینه ای برای پنهان کردن تغییر حالت در کنفرانس ها
+* رفع اشکال جزئی در چت
+* اصلاح پردازش بسته های جزئی
 
-h2. 0.9.19 (release date 2011-12-21)
+اچ۲. 0.9.19 (تاریخ انتشار 2011-12-21)
 
-* Polish translation (thank you, Qrix!)
-* Export message history to SD card
-* "Don't use SASL Authentication" option for old servers
-* Close all chats option
-* Hide keyboard after send message option
-* Icons updated
-* Adding contact dialog improved
-* Reconnection improved
-* Displaying offline contacts fixed
-* Vibration bug fixed 
-If vibro does not work please check phone settings or enable option: Settings - Notifications - Ignore system vibro settings.
+* ترجمه لهستانی (متشکرم، Qrix!)
+* تاریخچه پیام را به کارت SD صادر کنید
+* "از احراز هویت SASL استفاده نکنید" گزینه برای سرورهای قدیمی
+* گزینه همه چت ها را ببندید
+* مخفی کردن صفحه کلید پس از ارسال پیام گزینه
+* نمادها به روز شدند
+* افزودن گفتگوی تماس بهبود یافته است
+* اتصال مجدد بهبود یافته است
+* نمایش مخاطبین آفلاین ثابت
+* اشکال ارتعاش برطرف شد 
+اگر ویبرو کار نمی کند، لطفاً تنظیمات تلفن را بررسی کنید یا گزینه: تنظیمات - اعلان ها - تنظیمات ویبرو سیستم را نادیده بگیرید.
 
-h2. 0.9.18 (release date 2011-10-10)
+اچ۲. 0.9.18 (تاریخ انتشار 2011-10-10)
 
-* Start at phone boot option
-* Contact search
-* "Always show offline contacts" option for specified groups
-* "Away" status after specified timeout
-* Reconnection improved
-* Persistent contact list, does not disappear while disconnected
-* Contact list and chat scrolling speed improved
-* Disconnected rooms in contact list are always shown
-* Adding contacts menu fixed
-* Fixed vibro for some phones
-* Minor fixes
+* از گزینه بوت تلفن شروع کنید
+* جستجوی تماس
+* گزینه "همیشه مخاطبین آفلاین را نشان دهید" برای گروه های مشخص شده
+* وضعیت "دور" پس از تایم اوت مشخص شده
+* اتصال مجدد بهبود یافته است
+* لیست تماس مداوم، در حین قطع شدن ناپدید نمی شود
+* لیست تماس و سرعت پیمایش چت بهبود یافته است
+* اتاق های جدا شده در لیست تماس همیشه نشان داده می شوند
+* اضافه کردن منوی مخاطبین ثابت است
+* ویبرو ثابت برای برخی از تلفن ها
+* اصلاحات جزئی
 
-h2. 0.9.17 (release date 2011-06-30)
+اچ۲. 0.9.17 (تاریخ انتشار 2011-06-30)
 
-* SRV records support
-* Geolocation function is temporarily disabled.
+* پشتیبانی از سوابق SRV
+* تابع موقعیت جغرافیایی به طور موقت غیرفعال است.
 
-h2. 0.9.16 (release date 2011-06-20)
+اچ۲. 0.9.16 (تاریخ انتشار 2011-06-20)
 
-* Installation on SD card
-* Option to notify on incoming messages in open chat
-* Reduced traffic usage
-* Reconnection issues fix
-* Memory leak fix
-* Fixed work with the conferences
-* Fixed account settings update
-* Fixed notification about incoming messages
-* Minor fixes in chat
-* German translation fix (thank you, Niklas Casper, Sven Rohweder, Sven Henze, Julian Berkner)
+* نصب بر روی کارت SD
+* گزینه ای برای اطلاع از پیام های دریافتی در چت باز
+* کاهش استفاده از ترافیک
+* رفع مشکلات اتصال مجدد
+* رفع نشت حافظه
+* کار ثابت با کنفرانس ها
+* به روز رسانی تنظیمات حساب ثابت
+* اطلاع رسانی ثابت در مورد پیام های دریافتی
+* اصلاحات جزئی در چت
+* رفع ترجمه آلمانی (متشکرم، نیکلاس کاسپر، سون روهودر، سون هنزه، جولیان برکنر)
 
-h2. 0.9.15 (release date 2011-06-08)
+اچ۲. 0.9.15 (تاریخ انتشار 2011-06-08)
 
-* French translation (thank you, Charlie Huriel!)
-* Аccount type "Google Talk for Domains" added
-* Chat input box mad cursor fix
-* Speedup chat with long message history
-* Minor fixes in chat
-* Minor fixes in notification bar
-* Fix message duplication in MUC
-* Screen orientation change bug fixed
+* ترجمه فرانسوی (متشکرم، چارلی هوریل!)
+* نوع حساب "Google Talk for Domains" اضافه شد
+* جعبه ورودی چت mad cursor fix
+* چت افزایش سرعت با سابقه پیام طولانی
+* اصلاحات جزئی در چت
+* اصلاحات جزئی در نوار اعلان
+* رفع تکرار پیام در MUC
+* اشکال تغییر جهت صفحه ثابت شد
 
-h2. 0.9.14 (release date 2011-04-12)
+اچ۲. 0.9.14 (تاریخ انتشار 2011-04-12)
 
-* Space rocket on icon dedicated to 50th anniversary of first manned space flight by Yuri Gagarin (12.04.1961)
-* Basic multi user chat support (MUC)
-* Option to notify about incoming messages
-* Option to hide persistent notification
-* Heavily updated English and Russian translations
-* Menu rearranged
-* Chat's notification fix
-* Add account wizard improved
-* Status change window improved
+* موشک فضایی روی نماد اختصاص داده شده به پنجاهمین سالگرد اولین پرواز فضایی سرنشین دار توسط یوری گاگارین (12.04.1961)
+* پشتیبانی اولیه چت چند کاربره (MUC)
+* گزینه ای برای اطلاع از پیام های دریافتی
+* گزینه ای برای پنهان کردن اعلان مداوم
+* ترجمه های انگلیسی و روسی به شدت به روز شده است
+* منو دوباره مرتب شد
+* رفع اعلان چت
+* اضافه کردن جادوگر حساب بهبود یافته است
+* پنجره تغییر وضعیت بهبود یافته است
 
-h2. 0.9.13 (release date 2011-03-24)
+اچ۲. 0.9.13 (تاریخ انتشار 2011-03-24)
 
-* Chat switching by gestures
-* Option to turn off smiles/emoticons
-* Option to change status on screen switching-off
-* Compress and TLS issues fixed
-* Connection with jabberd2 servers fixed
+* تغییر چت با حرکات
+* گزینه ای برای خاموش کردن لبخند/شکلک
+* گزینه ای برای تغییر وضعیت در خاموش شدن صفحه
+* مشکلات فشرده سازی و TLS ثابت شد
+* اتصال با سرورهای jabberd2 ثابت شد
 
-h2. 0.9.12 (release date 2011-02-23)
+اچ۲. 0.9.12 (تاریخ انتشار 2011-02-23)
 
-* Color themes
+* تم های رنگی
 
-h2. 0.9.11 (release date 2011-02-01)
+اچ۲. 0.9.11 (تاریخ انتشار 2011-02-01)
 
-* Hi-res icons
-* Compression options
+* نمادهای Hi-res
+* گزینه های فشرده سازی
 
-h2. 0.9.10 (release date 2011-01-29)
+اچ۲. 0.9.10 (تاریخ انتشار 2011-01-29)
 
-* TLS option
-* Compression support
-* "Send message by Enter" option
-* Connection indicator
-* German language
-* Chat sped up significantly
-* Contact list fix
-* Vibro and light indication for some phones fix
-* Message receive fix
-* Reconnection on network change fix
+* گزینه TLS
+* پشتیبانی از فشرده سازی
+* گزینه "ارسال پیام توسط Enter"
+* نشانگر اتصال
+* زبان آلمانی
+* چت به طور قابل توجهی سرعت گرفت
+* رفع لیست تماس
+* لرزش و نشانگر نور برای برخی از تلفن ها برطرف می شود
+* رفع دریافت پیام
+* اتصال مجدد در رفع تغییر شبکه
 
-h2. 0.9.9 (release date 2010-12-24)
+اچ۲. 0.9.9 (تاریخ انتشار 2010-12-24)
 
-* Support for most Jabber servers
-* Fixed error in cs locale
-* Minor bugfixes
-* Merry Christmas!
+* پشتیبانی از اکثر سرورهای Jabber
+* خطای ثابت در cs locale
+* رفع اشکال جزئی
+* کریسمس مبارک!
 
-h2. 0.9.8 (release date 2010-12-10)
+اچ۲. 0.9.8 (تاریخ انتشار 2010-12-10)
 
-* English is now default language
-* Some changes in user interface
+* انگلیسی اکنون زبان پیش فرض است
+* برخی تغییرات در رابط کاربری
 
-h2. 0.9.7 (release date 2010-12-08)
+اچ۲. 0.9.7 (تاریخ انتشار 2010-12-08)
 
-* Bugs with chat input fixed
+* اشکالات با ورودی چت ثابت است
 
-h2. 0.9.6 (release date 2010-12-07)
+اچ۲. 0.9.6 (تاریخ انتشار 2010-12-07)
 
-* Support for googlemail.com added
-* Custom sound notifications
-* Chat switching by gestures (experimental)
-* Internal fixes.
+* پشتیبانی از googlemail.com اضافه شد
+* اعلان های سفارشی صدا
+* تغییر چت با حرکات (تجربی)
+* اصلاحات داخلی.
 
-h2. 0.9.5 (release date 2010-11-30)
+اچ۲. 0.9.5 (تاریخ انتشار 2010-11-30)
 
-* Typed but not sent text is now saved
-* Icons to display message status
+* تایپ شده اما متن ارسال نشده اکنون ذخیره می شود
+* نمادهایی برای نمایش وضعیت پیام
 
-h2. 0.9.4 (release date 2010-11-24)
+اچ۲. 0.9.4 (تاریخ انتشار 2010-11-24)
 
-* Emoticon support
+* پشتیبانی از شکلک
 
-h2. 0.9.3 (release date 2010-11-24)
+اچ۲. 0.9.3 (تاریخ انتشار 2010-11-24)
 
-* Context menu to quote chat message and to repeat send
-* Copy and paste chat message, clear message text
-* Remove selected chat message from history.
-* Chat with disconnected contacts fixed
+* منوی زمینه برای نقل قول پیام چت و تکرار ارسال
+* کپی و چسباندن پیام چت، متن پیام روشن
+* حذف پیام چت انتخاب شده از تاریخچه.
+* چت با مخاطبین قطع شده ثابت است
 
-h2. 0.9.2 (release date 2010-11-23)
+اچ۲. 0.9.2 (تاریخ انتشار 2010-11-23)
 
-* Expanding operations fix
+* گسترش عملیات رفع
 
-h2. 0.9.1 (release date 2010-11-23)
+اچ۲. 0.9.1 (تاریخ انتشار 2010-11-23)
 
-* Clear history according settings
-* Last message for contacts optimized
+* تاریخچه را با توجه به تنظیمات پاک کنید
+* آخرین پیام برای مخاطبین بهینه شده است
 
-h2. 0.9.0 (release date 2010-11-23)
+اچ۲. 0.9.0 (تاریخ انتشار 2010-11-23)
 
-* Data structure optimized
-* Multiple fixes and updates
+* ساختار داده بهینه شده است
+* رفع و به روز رسانی های متعدد
